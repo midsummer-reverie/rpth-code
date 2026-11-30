@@ -332,3 +332,57 @@ div.ssr-npc1-container {
 #blackheart { --npcdropheart: url(https://iili.io/nFkEA0J.md.png) center/95% no-repeat; --npchbg: url(https://iili.io/nFkEimB.png) center / cover; }
 #rainbowheart { --npcdropheart: url(https://iili.io/nFk11Fj.md.png) center/95% no-repeat; --npchbg: url(https://iili.io/nFkEimB.png) center / cover; }
 #noheartdrop { --npchbg: url(); }
+
+/* ===== [เพิ่มใหม่] หัวใจกะพริบหลายสี 2-6 สี ===== */
+
+/* รายชื่อสี: ใช้อ้างใน style ด้วย var(--h-ชื่อสี) */
+.ssr-npc1-container {
+    --h-yellow:  url(https://iili.io/nFk1woF.md.png);
+    --h-orange:  url(https://iili.io/nFk1daR.md.png);
+    --h-green:   url(https://iili.io/nFk1Zlf.md.png);
+    --h-blue:    url(https://iili.io/nFk1vcv.md.png);
+    --h-purple:  url(https://iili.io/nFkEnDP.md.png);
+    --h-pink:    url(https://iili.io/nFk1yD7.md.png);
+    --h-red:     url(https://iili.io/nFk1kKJ.md.png);
+    --h-white:   url(https://iili.io/nFkEFlj.md.png);
+    --h-black:   url(https://iili.io/nFkEA0J.md.png);
+    --h-rainbow: url(https://iili.io/nFk11Fj.md.png);
+}
+
+/* ตัวนับสีที่กำลังแสดง (วิ่ง 0,1,2,... ทีละขั้น) */
+@property --i {
+    syntax: '<integer>';
+    inherits: false;
+    initial-value: 0;
+}
+
+#blinkheart {
+    --npchbg: url(https://iili.io/nFkEimB.png) center / cover;
+    --hn: 2; /* จำนวนสี (ค่าเริ่มต้น) */
+    --h1: none; --h2: none; --h3: none; --h4: none; --h5: none; --h6: none;
+}
+
+/* วางรูปหัวใจทุกสีซ้อนกัน แล้วเลื่อนตัวที่ไม่ใช่รอบนี้ออกนอกวงกลม */
+.ssr-npc1-container #blinkheart .ssr-npc1-heart {
+    background-image: var(--h1), var(--h2), var(--h3), var(--h4), var(--h5), var(--h6);
+    background-repeat: no-repeat;
+    background-size: 95% auto;
+    background-position:
+        calc(50% + max(var(--i) - 0, 0 - var(--i)) * 30 * var(--u)) 50%,
+        calc(50% + max(var(--i) - 1, 1 - var(--i)) * 30 * var(--u)) 50%,
+        calc(50% + max(var(--i) - 2, 2 - var(--i)) * 30 * var(--u)) 50%,
+        calc(50% + max(var(--i) - 3, 3 - var(--i)) * 30 * var(--u)) 50%,
+        calc(50% + max(var(--i) - 4, 4 - var(--i)) * 30 * var(--u)) 50%,
+        calc(50% + max(var(--i) - 5, 5 - var(--i)) * 30 * var(--u)) 50%;
+    /* เวลาต่อ 1 สี = --npcblink (ค่าเริ่มต้น 0.5s) */
+    animation: ssr-heart-cycle calc(var(--npcblink, 0.5s) * var(--hn)) steps(var(--hn)) infinite;
+}
+
+@keyframes ssr-heart-cycle {
+    from { --i: 0; }
+    to   { --i: var(--hn); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .ssr-npc1-container #blinkheart .ssr-npc1-heart { animation: none; }
+}
