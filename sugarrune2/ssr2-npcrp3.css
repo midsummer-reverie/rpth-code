@@ -375,12 +375,12 @@ div.npc3-container::before {
 .npc3-container :is(.blinkheart, #blinkheart, #blinkheart1, #blinkheart2) {
     --npchbg: url(https://iili.io/nFkEimB.png) center / cover;
     --hn: 2;
-    --h1: none; --h2: none; --h3: none; --h4: none; --h5: none; --h6: none;
+    --h1: none; --h2: none; --h3: none; --h4: none; --h5: none; --h6: none; --h7: none; --h8: none;
 }
 
 /* วางรูปหัวใจทุกสีซ้อนกัน แล้วเลื่อนตัวที่ไม่ใช่รอบนี้ออกนอกวงกลม */
 .npc3-container :is(.blinkheart, #blinkheart, #blinkheart1, #blinkheart2) .npc3-heart {
-    background-image: var(--h1), var(--h2), var(--h3), var(--h4), var(--h5), var(--h6);
+    background-image: var(--h1), var(--h2), var(--h3), var(--h4), var(--h5), var(--h6), var(--h7), var(--h8);
     background-repeat: no-repeat;
     background-size: 95% auto;
     background-position:
@@ -389,7 +389,9 @@ div.npc3-container::before {
         calc(50% + max(var(--i) - 2, 2 - var(--i)) * 30 * var(--u)) 50%,
         calc(50% + max(var(--i) - 3, 3 - var(--i)) * 30 * var(--u)) 50%,
         calc(50% + max(var(--i) - 4, 4 - var(--i)) * 30 * var(--u)) 50%,
-        calc(50% + max(var(--i) - 5, 5 - var(--i)) * 30 * var(--u)) 50%;
+        calc(50% + max(var(--i) - 5, 5 - var(--i)) * 30 * var(--u)) 50%,
+        calc(50% + max(var(--i) - 6, 6 - var(--i)) * 30 * var(--u)) 50%,
+        calc(50% + max(var(--i) - 7, 7 - var(--i)) * 30 * var(--u)) 50%;
     /* เวลาต่อ 1 สี = --npcblink (ค่าเริ่มต้น 0.5s) */
     animation: npc3-heart-cycle calc(var(--npcblink, 0.5s) * var(--hn)) steps(var(--hn)) infinite;
 }
