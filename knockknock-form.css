@@ -1,12 +1,12 @@
-/* Copy this file to your CSS host and use its public URL in the forum-code form. */
+/* Forum reply card stylesheet */
 .kk-forum-card {
   --kk-accent: #a94f3a;
   --kk-accent-soft: #f5e0d7;
   --kk-ink: #563a2c;
   --kk-paper: #fff9ed;
   box-sizing: border-box;
-  width: min(100%, 72vw);
-  margin: 1.5vw auto;
+  width: 80%;
+  margin: auto;
   padding: clamp(1rem, 2.4vw, 2.2rem);
   border: .22vw solid #b88d6c;
   border-radius: 2.4vw;
@@ -35,6 +35,29 @@
   border-radius: 1.5vw;
   background: linear-gradient(135deg, var(--kk-accent-soft), var(--kk-paper));
   text-align: center;
+}
+
+.kk-forum-card__images {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2vw;
+  margin: 0 auto 1vw;
+}
+
+.kk-forum-card__logo {
+  display: block;
+  width: clamp(8rem, 24vw, 22rem);
+  height: auto;
+  object-fit: contain;
+}
+
+.kk-forum-card__fairy {
+  display: block;
+  width: clamp(5rem, 14vw, 12rem);
+  height: clamp(6rem, 18vw, 15rem);
+  object-fit: contain;
+  filter: drop-shadow(0 .5vw .45vw #56391d30);
 }
 
 .kk-forum-card__eyebrow {
@@ -107,7 +130,7 @@
 .kk-forum-card__section em { color: #9c8a76; font-size: .9em; }
 
 @media (max-width: 680px) {
-  .kk-forum-card { width: 96vw; margin: 2vw auto; padding: 3.5vw; border-width: .6vw; border-radius: 4vw; }
+  .kk-forum-card { width: 80%; margin: auto; padding: 3.5vw; border-width: .6vw; border-radius: 4vw; }
   .kk-forum-card__header { margin-bottom: 2.5vw; padding: 2.5vw; border-radius: 2.8vw; }
   .kk-forum-card__section { margin-top: 2vw; padding: 2.5vw; border-radius: 2.6vw; }
   .kk-forum-card__section li { align-items: flex-start; flex-direction: column; gap: .15em; border-radius: 1.8vw; }
