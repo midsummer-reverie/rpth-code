@@ -1,0 +1,114 @@
+/* Copy this file to your CSS host and use its public URL in the forum-code form. */
+.kk-forum-card {
+  --kk-accent: #a94f3a;
+  --kk-accent-soft: #f5e0d7;
+  --kk-ink: #563a2c;
+  --kk-paper: #fff9ed;
+  box-sizing: border-box;
+  width: min(100%, 72vw);
+  margin: 1.5vw auto;
+  padding: clamp(1rem, 2.4vw, 2.2rem);
+  border: .22vw solid #b88d6c;
+  border-radius: 2.4vw;
+  background: var(--kk-paper);
+  box-shadow: 0 .45vw 0 #e2cfb2, 0 1.2vw 2.5vw #58391d1c;
+  color: var(--kk-ink);
+  font-family: "Mali", "Noto Sans Thai", sans-serif;
+  font-size: clamp(.85rem, 1.15vw, 1.1rem);
+  line-height: 1.8;
+}
+
+.kk-forum-card *,
+.kk-forum-card *::before,
+.kk-forum-card *::after { box-sizing: border-box; }
+
+.kk-forum-card[data-fairy="hearth"] { --kk-accent: #a94f3a; --kk-accent-soft: #f5e0d7; }
+.kk-forum-card[data-fairy="wander"] { --kk-accent: #68754a; --kk-accent-soft: #e9efda; }
+.kk-forum-card[data-fairy="reverie"] { --kk-accent: #89618a; --kk-accent-soft: #f0e5f1; }
+.kk-forum-card[data-fairy="still"] { --kk-accent: #687d91; --kk-accent-soft: #e4edf2; }
+.kk-forum-card[data-fairy="wish"] { --kk-accent: #ad8144; --kk-accent-soft: #f6ebd2; }
+
+.kk-forum-card__header {
+  margin: 0 0 1.5vw;
+  padding: 1.2vw 1.5vw;
+  border: .16vw solid color-mix(in srgb, var(--kk-accent) 72%, white);
+  border-radius: 1.5vw;
+  background: linear-gradient(135deg, var(--kk-accent-soft), var(--kk-paper));
+  text-align: center;
+}
+
+.kk-forum-card__eyebrow {
+  color: var(--kk-accent);
+  font-size: .78em;
+  font-weight: 700;
+  letter-spacing: .12em;
+}
+
+.kk-forum-card h1 {
+  margin: .25em 0 0;
+  color: var(--kk-accent);
+  font-size: clamp(1.2rem, 2vw, 2rem);
+  line-height: 1.45;
+}
+
+.kk-forum-card h1 small {
+  display: block;
+  margin-top: .2em;
+  color: var(--kk-ink);
+  font-size: .62em;
+  font-weight: 500;
+}
+
+.kk-forum-card__section {
+  margin-top: 1vw;
+  padding: 1.1vw 1.35vw;
+  border: .14vw dashed color-mix(in srgb, var(--kk-accent) 45%, white);
+  border-radius: 1.35vw;
+  background: color-mix(in srgb, var(--kk-accent-soft) 48%, white);
+}
+
+.kk-forum-card__section h2 {
+  display: flex;
+  align-items: center;
+  gap: .55em;
+  margin: 0 0 .7em;
+  color: var(--kk-accent);
+  font-size: clamp(1rem, 1.35vw, 1.3rem);
+  line-height: 1.55;
+}
+
+.kk-forum-card__section h2::before {
+  content: "✦";
+  color: var(--kk-accent);
+  font-size: .9em;
+}
+
+.kk-forum-card__section ol {
+  display: grid;
+  gap: .45vw;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.kk-forum-card__section li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1em;
+  padding: .5em .8em;
+  border: .1vw solid color-mix(in srgb, var(--kk-accent) 24%, white);
+  border-radius: .8vw;
+  background: var(--kk-paper);
+}
+
+.kk-forum-card__section li span { min-width: 0; }
+.kk-forum-card__section a { color: var(--kk-accent); font-weight: 700; text-underline-offset: .2em; }
+.kk-forum-card__section em { color: #9c8a76; font-size: .9em; }
+
+@media (max-width: 680px) {
+  .kk-forum-card { width: 96vw; margin: 2vw auto; padding: 3.5vw; border-width: .6vw; border-radius: 4vw; }
+  .kk-forum-card__header { margin-bottom: 2.5vw; padding: 2.5vw; border-radius: 2.8vw; }
+  .kk-forum-card__section { margin-top: 2vw; padding: 2.5vw; border-radius: 2.6vw; }
+  .kk-forum-card__section li { align-items: flex-start; flex-direction: column; gap: .15em; border-radius: 1.8vw; }
+}
