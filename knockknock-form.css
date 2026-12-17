@@ -1,137 +1,202 @@
-/* Forum reply card stylesheet */
+/* Knock, Knock! — Forum reply card (cozy café style, matches the test page) */
+@import url('https://fonts.googleapis.com/css2?family=Mali:wght@400;500;600;700&family=Noto+Sans+Thai:wght@400;600&display=swap');
+
 .kk-forum-card {
   --kk-accent: #a94f3a;
   --kk-accent-soft: #f5e0d7;
-  --kk-ink: #563a2c;
-  --kk-paper: #fff9ed;
+  --kk-ink: #5d3a29;
+  --kk-paper: #fff7e4;
+  --kk-butter: #f7e8b8;
+  --kk-line: #dccaa6;
+  --kk-deep: #4a2e1f;
+  --kk-brown: #6f4632;
+
+  position: relative;
   box-sizing: border-box;
   width: 80%;
   margin: auto;
-  padding: clamp(1rem, 2.4vw, 2.2rem);
-  border: .22vw solid #b88d6c;
-  border-radius: 2.4vw;
+  overflow: hidden;
+  padding: 54px clamp(12px, 3vw, 26px) clamp(14px, 3vw, 24px);
+  border: 6px solid var(--kk-deep);
+  border-radius: 30px;
   background: var(--kk-paper);
-  box-shadow: 0 .45vw 0 #e2cfb2, 0 1.2vw 2.5vw #58391d1c;
+  box-shadow: 0 6px 0 #3a2418, 0 16px 30px #3a24182e, inset 0 0 0 3px #fffdf6;
   color: var(--kk-ink);
   font-family: "Mali", "Noto Sans Thai", sans-serif;
-  font-size: clamp(.85rem, 1.15vw, 1.1rem);
+  font-size: clamp(.85rem, 1.1vw, 1.02rem);
   line-height: 1.8;
 }
+.kk-forum-card *, .kk-forum-card *::before, .kk-forum-card *::after { box-sizing: border-box; }
 
-.kk-forum-card *,
-.kk-forum-card *::before,
-.kk-forum-card *::after { box-sizing: border-box; }
-
-.kk-forum-card[data-fairy="hearth"] { --kk-accent: #a94f3a; --kk-accent-soft: #f5e0d7; }
-.kk-forum-card[data-fairy="wander"] { --kk-accent: #68754a; --kk-accent-soft: #e9efda; }
+/* สีประจำภูต (ใช้กับป้ายหัวข้อ เลขข้อ และปุ่มลิงก์) */
+.kk-forum-card[data-fairy="hearth"]  { --kk-accent: #a94f3a; --kk-accent-soft: #f5e0d7; }
+.kk-forum-card[data-fairy="wander"]  { --kk-accent: #68754a; --kk-accent-soft: #e9efda; }
 .kk-forum-card[data-fairy="reverie"] { --kk-accent: #89618a; --kk-accent-soft: #f0e5f1; }
-.kk-forum-card[data-fairy="still"] { --kk-accent: #687d91; --kk-accent-soft: #e4edf2; }
-.kk-forum-card[data-fairy="wish"] { --kk-accent: #ad8144; --kk-accent-soft: #f6ebd2; }
+.kk-forum-card[data-fairy="still"]   { --kk-accent: #5f7690; --kk-accent-soft: #e4edf2; }
+.kk-forum-card[data-fairy="wish"]    { --kk-accent: #9a6f33; --kk-accent-soft: #f6ebd2; }
 
-.kk-forum-card__header {
-  margin: 0 0 1.5vw;
-  padding: 1.2vw 1.5vw;
-  border: .16vw solid color-mix(in srgb, var(--kk-accent) 72%, white);
-  border-radius: 1.5vw;
-  background: linear-gradient(135deg, var(--kk-accent-soft), var(--kk-paper));
-  text-align: center;
+/* กันสาดร้านด้านบน */
+.kk-forum-card::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 38px;
+  background: repeating-linear-gradient(90deg, #fdebc8 0 44px, #a9bf6a 44px 88px);
+  -webkit-mask: linear-gradient(#000, #000) 0 0 / 100% 16px no-repeat,
+                radial-gradient(circle at 22px 0, #000 21px, transparent 22px) 0 16px / 44px 22px repeat-x;
+          mask: linear-gradient(#000, #000) 0 0 / 100% 16px no-repeat,
+                radial-gradient(circle at 22px 0, #000 21px, transparent 22px) 0 16px / 44px 22px repeat-x;
+  filter: drop-shadow(0 2px 0 var(--kk-deep));
 }
 
+/* ===== Header (แบนเนอร์ลายทแยง) ===== */
+.kk-forum-card__header {
+  margin: 0 0 16px;
+  padding: 18px 18px 20px;
+  border: 3px solid var(--kk-deep);
+  border-radius: 22px;
+  background: repeating-linear-gradient(135deg, #7b4f39 0 16px, #86583f 16px 32px);
+  box-shadow: 0 4px 0 #3a2418;
+  color: #fff6e2;
+  text-align: center;
+}
 .kk-forum-card__images {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 2vw;
-  margin: 0 auto 1vw;
+  flex-wrap: wrap;
+  gap: 14px 20px;
+  margin: 0 auto 12px;
 }
-
 .kk-forum-card__logo {
   display: block;
-  width: clamp(8rem, 24vw, 22rem);
+  width: clamp(9rem, 24vw, 18rem);
   height: auto;
+  padding: 8px 20px;
+  border: 3px solid #e7c7b0;
+  border-radius: 28px;
+  background: linear-gradient(180deg, #a16d56, #86563f);
+  box-shadow: 0 4px 0 #583a2b;
   object-fit: contain;
 }
-
 .kk-forum-card__fairy {
   display: block;
-  width: clamp(5rem, 14vw, 12rem);
-  height: clamp(6rem, 18vw, 15rem);
+  width: clamp(5.5rem, 12vw, 8.5rem);
+  height: clamp(5.5rem, 12vw, 8.5rem);
+  padding: 8%;
+  border: 5px solid #fff;
+  border-radius: 50%;
+  background: radial-gradient(#e2bf9a 1.6px, transparent 2.2px) 0 0 / 12px 12px, #f0d9bd;
+  box-shadow: 0 0 0 3px #3f271a66;
   object-fit: contain;
-  filter: drop-shadow(0 .5vw .45vw #56391d30);
 }
-
 .kk-forum-card__eyebrow {
-  color: var(--kk-accent);
-  font-size: .78em;
-  font-weight: 700;
-  letter-spacing: .12em;
+  display: block;
+  color: #f3dec0;
+  font-size: .75em;
+  font-weight: 600;
+  letter-spacing: .16em;
 }
-
 .kk-forum-card h1 {
   margin: .25em 0 0;
-  color: var(--kk-accent);
-  font-size: clamp(1.2rem, 2vw, 2rem);
+  color: #fff6e2;
+  font-family: inherit;
+  font-size: clamp(1.25rem, 2.2vw, 1.9rem);
   line-height: 1.45;
 }
-
 .kk-forum-card h1 small {
   display: block;
-  margin-top: .2em;
-  color: var(--kk-ink);
-  font-size: .62em;
+  margin-top: .15em;
+  color: #f3dec0;
+  font-size: .6em;
   font-weight: 500;
 }
 
+/* ===== Sections (กล่องสีเนย) ===== */
 .kk-forum-card__section {
-  margin-top: 1vw;
-  padding: 1.1vw 1.35vw;
-  border: .14vw dashed color-mix(in srgb, var(--kk-accent) 45%, white);
-  border-radius: 1.35vw;
-  background: color-mix(in srgb, var(--kk-accent-soft) 48%, white);
+  margin-top: 14px;
+  padding: 14px 16px 16px;
+  border: 2px solid #c29a58;
+  border-radius: 22px 22px 22px 8px;
+  background: var(--kk-butter);
+  box-shadow: 0 4px 0 #d9bd82, inset 0 0 0 3px #ffffff59;
 }
-
 .kk-forum-card__section h2 {
   display: flex;
   align-items: center;
-  gap: .55em;
-  margin: 0 0 .7em;
-  color: var(--kk-accent);
-  font-size: clamp(1rem, 1.35vw, 1.3rem);
-  line-height: 1.55;
+  gap: .6em;
+  margin: 0 0 .8em;
+  padding-bottom: .55em;
+  border-bottom: 2px dashed #d3b97f;
+  color: var(--kk-ink);
+  font-family: inherit;
+  font-size: clamp(1rem, 1.3vw, 1.25rem);
+  line-height: 1.5;
 }
-
 .kk-forum-card__section h2::before {
   content: "✦";
-  color: var(--kk-accent);
-  font-size: .9em;
-}
-
-.kk-forum-card__section ol {
+  flex: 0 0 auto;
   display: grid;
-  gap: .45vw;
-  margin: 0;
-  padding: 0;
-  list-style: none;
+  place-items: center;
+  width: 1.9em; height: 1.9em;
+  border: 3px solid #fff;
+  border-radius: 50%;
+  background: var(--kk-accent);
+  box-shadow: 0 0 0 3px var(--kk-accent-soft);
+  color: #fff;
+  font-size: .8em;
 }
 
+/* รายการลิงก์: แถวแคปซูล + เลขข้อ + ปุ่มลิงก์ */
+.kk-forum-card__section ol { display: grid; gap: 9px; margin: 0; padding: 0; list-style: none; counter-reset: kk; }
 .kk-forum-card__section li {
+  counter-increment: kk;
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 1em;
-  padding: .5em .8em;
-  border: .1vw solid color-mix(in srgb, var(--kk-accent) 24%, white);
-  border-radius: .8vw;
-  background: var(--kk-paper);
+  gap: .7em;
+  padding: .4em .5em .4em .55em;
+  border: 2.5px solid #d8c196;
+  border-radius: 20px;
+  background: #fffaf0;
+  box-shadow: 0 3px 0 #e6d4ad;
 }
-
-.kk-forum-card__section li span { min-width: 0; }
-.kk-forum-card__section a { color: var(--kk-accent); font-weight: 700; text-underline-offset: .2em; }
+.kk-forum-card__section li::before {
+  content: counter(kk);
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  width: 1.85em; height: 1.85em;
+  border: 2px solid color-mix(in srgb, var(--kk-accent) 40%, white);
+  border-radius: 50%;
+  background: var(--kk-accent-soft);
+  color: var(--kk-accent);
+  font-size: .85em;
+  font-weight: 700;
+}
+.kk-forum-card__section li:only-child::before { content: "✦"; }
+.kk-forum-card__section li span { flex: 1; min-width: 0; }
+.kk-forum-card__section a {
+  flex: 0 0 auto;
+  padding: .3em .95em;
+  border-radius: 999px;
+  background: var(--kk-accent);
+  box-shadow: 0 3px 0 color-mix(in srgb, var(--kk-accent) 55%, black);
+  color: #fff;
+  font-size: .85em;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: transform .3s cubic-bezier(.25,.1,.25,1), filter .3s;
+}
+.kk-forum-card__section a:hover { transform: translateY(-1px); filter: brightness(1.08); }
 .kk-forum-card__section em { color: #9c8a76; font-size: .9em; }
 
 @media (max-width: 680px) {
-  .kk-forum-card { width: 80%; margin: auto; padding: 3.5vw; border-width: .6vw; border-radius: 4vw; }
-  .kk-forum-card__header { margin-bottom: 2.5vw; padding: 2.5vw; border-radius: 2.8vw; }
-  .kk-forum-card__section { margin-top: 2vw; padding: 2.5vw; border-radius: 2.6vw; }
-  .kk-forum-card__section li { align-items: flex-start; flex-direction: column; gap: .15em; border-radius: 1.8vw; }
+  .kk-forum-card { padding-top: 48px; border-width: 5px; border-radius: 24px; }
+  .kk-forum-card__header { padding: 14px 12px 16px; border-radius: 18px; }
+  .kk-forum-card__section { padding: 12px; border-radius: 18px 18px 18px 6px; }
+  .kk-forum-card__section li { flex-wrap: wrap; border-radius: 16px; }
+  .kk-forum-card__section li span { flex-basis: calc(100% - 3em); }
+  .kk-forum-card__section a { margin-left: 2.6em; }
 }
+@media (prefers-reduced-motion: reduce) { .kk-forum-card__section a { transition: none; } }
