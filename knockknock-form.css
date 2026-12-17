@@ -72,22 +72,18 @@
   display: block;
   width: clamp(9rem, 24vw, 18rem);
   height: auto;
-  padding: 8px 20px;
-  border: 3px solid #e7c7b0;
-  border-radius: 28px;
-  background: linear-gradient(180deg, #a16d56, #86563f);
-  box-shadow: 0 4px 0 #583a2b;
   object-fit: contain;
+  filter: drop-shadow(0 2px 2px #3a241866);
 }
 .kk-forum-card__fairy {
   display: block;
-  width: clamp(5.5rem, 12vw, 8.5rem);
-  height: clamp(5.5rem, 12vw, 8.5rem);
-  padding: 8%;
+  width: clamp(7rem, 17vw, 11.5rem);
+  height: clamp(7rem, 17vw, 11.5rem);
+  padding: 4%;
   border: 5px solid #fff;
   border-radius: 50%;
-  background: radial-gradient(#e2bf9a 1.6px, transparent 2.2px) 0 0 / 12px 12px, #f0d9bd;
-  box-shadow: 0 0 0 3px #3f271a66;
+  background: radial-gradient(#e2bf9a 1.6px, transparent 2.2px) 0 0 / 12px 12px, #f6e6cc;
+  box-shadow: 0 0 0 4px var(--kk-accent), 0 8px 16px #3a241855;
   object-fit: contain;
 }
 .kk-forum-card__eyebrow {
