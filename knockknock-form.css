@@ -180,14 +180,18 @@
   border-radius: 999px;
   background: var(--kk-accent);
   box-shadow: 0 3px 0 color-mix(in srgb, var(--kk-accent) 55%, black);
-  color: #fff;
+  color: #fff !important;
   font-size: .85em;
   font-weight: 700;
-  text-decoration: none;
+  text-decoration: none !important;
   white-space: nowrap;
   transition: transform .3s cubic-bezier(.25,.1,.25,1), filter .3s;
 }
-.kk-forum-card__link:hover { transform: translateY(-1px); filter: brightness(1.08); }
+.kk-forum-card__link:link,
+.kk-forum-card__link:visited,
+.kk-forum-card__link:active,
+.kk-forum-card__link:focus { color: #fff !important; text-decoration: none !important; }
+.kk-forum-card__link:hover { color: #fff !important; transform: translateY(-1px); filter: brightness(1.08); }
 
 @media (max-width: 680px) {
   .kk-forum-card { padding-top: 48px; border-width: 5px; border-radius: 24px; }
