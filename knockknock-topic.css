@@ -201,6 +201,7 @@
   background: var(--ke-green-l);
   font-size: 1.35rem;
   line-height: 1;
+  font-size: 1vw;
 }
 .kk-event__reward-name { font-weight: 700; color: var(--ke-ink); }
 .kk-event__reward-note { margin-top: .1em; color: #8c6b4e; font-size: .88em; }
