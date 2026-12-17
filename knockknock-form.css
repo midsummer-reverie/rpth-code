@@ -187,11 +187,13 @@
   white-space: nowrap;
   transition: transform .3s cubic-bezier(.25,.1,.25,1), filter .3s;
 }
-.kk-forum-card__link:link,
-.kk-forum-card__link:visited,
-.kk-forum-card__link:active,
-.kk-forum-card__link:focus { color: #fff !important; text-decoration: none !important; }
-.kk-forum-card__link:hover { color: #fff !important; transform: translateY(-1px); filter: brightness(1.08); }
+.kk-forum-card .kk-forum-card__section .kk-forum-card__item a.kk-forum-card__link:link,
+.kk-forum-card .kk-forum-card__section .kk-forum-card__item a.kk-forum-card__link:visited,
+.kk-forum-card .kk-forum-card__section .kk-forum-card__item a.kk-forum-card__link:active,
+.kk-forum-card .kk-forum-card__section .kk-forum-card__item a.kk-forum-card__link:focus,
+.kk-forum-card .kk-forum-card__section .kk-forum-card__item a.kk-forum-card__link:hover,
+.kk-forum-card .kk-forum-card__section .kk-forum-card__item a.kk-forum-card__link { color: #fff !important; -webkit-text-fill-color: #fff !important; text-decoration: none !important; }
+.kk-forum-card .kk-forum-card__section .kk-forum-card__item a.kk-forum-card__link:hover { transform: translateY(-1px); filter: brightness(1.08); }
 
 @media (max-width: 680px) {
   .kk-forum-card { padding-top: 48px; border-width: 5px; border-radius: 24px; }
