@@ -10,6 +10,7 @@
   --kk-line: #dccaa6;
   --kk-deep: #4a2e1f;
   --kk-brown: #6f4632;
+  --kk-awning: #a9bf6a;
 
   position: relative;
   box-sizing: border-box;
@@ -29,11 +30,11 @@
 .kk-forum-card *, .kk-forum-card *::before, .kk-forum-card *::after { box-sizing: border-box; }
 
 /* สีประจำภูต (ใช้กับป้ายหัวข้อ เลขข้อ และปุ่มลิงก์) */
-.kk-forum-card[data-fairy="hearth"]  { --kk-accent: #a94f3a; --kk-accent-soft: #f5e0d7; }
-.kk-forum-card[data-fairy="wander"]  { --kk-accent: #68754a; --kk-accent-soft: #e9efda; }
-.kk-forum-card[data-fairy="reverie"] { --kk-accent: #89618a; --kk-accent-soft: #f0e5f1; }
-.kk-forum-card[data-fairy="still"]   { --kk-accent: #5f7690; --kk-accent-soft: #e4edf2; }
-.kk-forum-card[data-fairy="wish"]    { --kk-accent: #9a6f33; --kk-accent-soft: #f6ebd2; }
+.kk-forum-card[data-fairy="hearth"]  { --kk-accent: #a94f3a; --kk-accent-soft: #f5e0d7; --kk-awning: #d98a74; }
+.kk-forum-card[data-fairy="wander"]  { --kk-accent: #68754a; --kk-accent-soft: #e9efda; --kk-awning: #a9bf6a; }
+.kk-forum-card[data-fairy="reverie"] { --kk-accent: #89618a; --kk-accent-soft: #f0e5f1; --kk-awning: #c39cc4; }
+.kk-forum-card[data-fairy="still"]   { --kk-accent: #5f7690; --kk-accent-soft: #e4edf2; --kk-awning: #9fb9cf; }
+.kk-forum-card[data-fairy="wish"]    { --kk-accent: #9a6f33; --kk-accent-soft: #f6ebd2; --kk-awning: #e2b868; }
 
 /* กันสาดร้านด้านบน */
 .kk-forum-card::before {
@@ -41,7 +42,7 @@
   position: absolute;
   top: 0; left: 0; right: 0;
   height: 38px;
-  background: repeating-linear-gradient(90deg, #fdebc8 0 44px, #a9bf6a 44px 88px);
+  background: repeating-linear-gradient(90deg, #fdebc8 0 44px, var(--kk-awning) 44px 88px);
   -webkit-mask: linear-gradient(#000, #000) 0 0 / 100% 16px no-repeat,
                 radial-gradient(circle at 22px 0, #000 21px, transparent 22px) 0 16px / 44px 22px repeat-x;
           mask: linear-gradient(#000, #000) 0 0 / 100% 16px no-repeat,
