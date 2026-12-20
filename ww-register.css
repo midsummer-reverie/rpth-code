@@ -1,0 +1,147 @@
+@import url("https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap");
+
+.wwre-wrap {
+  container-type: inline-size;
+  width: 100%;
+}
+
+.wwre-card {
+  width: 80%;
+  margin: 2cqw auto;
+  display: grid;
+  grid-template-rows: auto auto auto;
+  grid-template-columns: 1fr 1.75fr;
+  font: 1cqw 'Google Sans';
+  position: relative;
+  isolation: isolate;
+}
+
+/* เส้นขอบแดงด้านใน */
+.wwre-card::before {
+  content: "";
+  position: absolute;
+  inset: 1.2cqw;
+  border: 0.1cqw solid var(--wwre-red);
+  z-index: 3;
+  pointer-events: none;
+}
+
+.wwre-side {
+  grid-area: 1/1/3/2;
+  background: var(--wwre-dark);
+}
+
+.wwre-banner {
+  grid-area: 1/2/2/3;
+  aspect-ratio: 2/1;
+  background: linear-gradient(90deg, var(--wwre-dark) 0%, rgba(255,255,255,0) 100%), var(--wwre-banner-img) center/cover;
+  display: grid;
+  box-sizing: border-box;
+  padding: 2.2cqw;
+}
+
+.wwre-logo {
+  grid-area: 1/1;
+  justify-self: end;
+  width: 20%;
+  aspect-ratio: 1.33/1;
+  background: var(--wwre-white);
+  -webkit-mask: url(https://www.bbimg.org/images/2026/12/19/oRcZaWl.png) center/cover;
+  mask: url(https://www.bbimg.org/images/2026/12/19/oRcZaWl.png) center/cover;
+}
+
+.wwre-name {
+  grid-area: 2/2/3/3;
+  background: var(--wwre-red);
+  box-sizing: border-box;
+  padding: 1cqw 1cqw 1cqw 2.5cqw;
+  font-size: 1.85cqw;
+  font-weight: 600;
+  box-shadow: 0 4px 6px 0 rgba(0,0,0,0.4);
+  z-index: 4;
+}
+
+.wwre-blood {
+  font-size: 1.3cqw;
+  font-weight: 600;
+  color: var(--wwre-blood);
+}
+.wwre-blood::before { content: "สายเลือด: "; }
+
+.wwre-body-bg {
+  grid-area: 3/1/4/3;
+  background: var(--wwre-body);
+  z-index: 2;
+}
+
+.wwre-content {
+  grid-area: 3/1/4/3;
+  box-sizing: border-box;
+  padding: 2.75cqw;
+  z-index: 5;
+}
+
+.wwre-sec {
+  line-height: 1.7;
+  font-size: 1.05cqw;
+}
+.wwre-sec-lg { font-size: 1.25cqw; }
+
+.wwre-hr {
+  width: 100%;
+  height: 0.05cqw;
+  border: 0;
+  background: var(--wwre-label);
+  margin: 1.55cqw auto;
+}
+
+/* หัวข้อ */
+.wwre-row::before {
+  color: var(--wwre-label);
+  font-weight: 500;
+  padding-right: 0.85cqw;
+}
+.wwre-birth::before   { content: "วัน เดือน ปีเกิด:"; }
+.wwre-gender::before  { content: "เพศ:"; }
+.wwre-origin::before  { content: "เชื้อชาติ-สัญชาติ:"; }
+.wwre-size::before    { content: "น้ำหนัก-ส่วนสูง:"; }
+.wwre-house::before   { content: "บ้าน/โรงเรียน:"; }
+.wwre-year::before    { content: "อาชีพ/ชั้นปี:"; }
+.wwre-history::before { content: "ประวัติตัวละคร:"; }
+.wwre-trait::before   { content: "ลักษณะนิสัย:"; }
+.wwre-like::before    { content: "สิ่งที่ชอบ:"; }
+.wwre-dislike::before { content: "สิ่งที่ไม่ชอบ:"; }
+.wwre-pet::before     { content: "สัตว์เลี้ยง:"; }
+.wwre-guardian::before{ content: "สัตว์ผู้พิทักษ์:"; }
+.wwre-wandinfo::before{ content: "ข้อมูลไม้กายสิทธิ์:"; }
+.wwre-face::before    { content: "เฟซเคลม:"; }
+
+.wwre-wand {
+  width: 70%;
+  margin: 1.55cqw auto 0.55cqw;
+  pointer-events: none;
+}
+.wwre-wand img { width: 100%; display: block; }
+
+.wwre-wand-text {
+  width: fit-content;
+  max-width: 80%;
+  margin: auto;
+  color: var(--wwre-label);
+  font-weight: 500;
+  font-style: italic;
+  text-align: center;
+}
+
+.wwre-photo {
+  grid-area: 1/1/4/3;
+  width: 40%;
+  aspect-ratio: 1/1.2;
+  box-sizing: border-box;
+  border: 0.35cqw solid var(--wwre-white);
+  margin: -1cqw 0 0 -1cqw;
+  box-shadow: 0 0 6px 0 rgba(0,0,0,0.75);
+  rotate: -1.25deg;
+  background: var(--wwre-photo-img) center/cover;
+  z-index: 6;
+}
