@@ -3,6 +3,8 @@
 .wwre-wrap {
   container-type: inline-size;
   width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
 }
 
 .wwre-card {
@@ -14,7 +16,6 @@
   font: 1cqw 'Google Sans';
   position: relative;
   isolation: isolate;
-  max-width: 850px;
 }
 
 /* เส้นขอบแดงด้านใน */
@@ -35,7 +36,7 @@
 .wwre-banner {
   grid-area: 1/2/2/3;
   aspect-ratio: 2/1;
-  background: linear-gradient(90deg, var(--wwre-body) 0%, rgba(255,255,255,0) 100%), var(--wwre-banner-img) center/cover;
+  background: linear-gradient(90deg, var(--wwre-body) 0%, rgba(255,255,255,0) 100%), var(--wwre-banner-img);
   display: grid;
   box-sizing: border-box;
   padding: 2.2cqw;
@@ -85,9 +86,13 @@
 .wwre-sec {
   line-height: 1.7;
   font-size: 1.05cqw;
-  color: var(--wwre-text);
 }
 .wwre-sec-lg { font-size: 1.25cqw; }
+
+/* สีตัวหนังสือเนื้อหา */
+.wwre-text {
+  color: var(--wwre-text);
+}
 
 .wwre-hr {
   width: 100%;
@@ -144,6 +149,6 @@
   margin: -1cqw 0 0 -1cqw;
   box-shadow: 0 0 6px 0 rgba(0,0,0,0.75);
   rotate: -1.25deg;
-  background: var(--wwre-photo-img) center/cover;
+  background: var(--wwre-photo-img);
   z-index: 6;
 }
