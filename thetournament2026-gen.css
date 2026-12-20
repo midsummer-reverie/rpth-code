@@ -6,7 +6,7 @@
     width: 80%;
     margin: auto;
     display: grid;
-    background: radial-gradient(80% 50% at 50% 40%, var(--radialbg) 0%, rgba(0, 0, 0, 0) 60%);
+    background: radial-gradient(80% 50% at 50% 40%, color-mix(in srgb var(--radialbg) 50%, transparent 50%) 0%, rgba(0, 0, 0, 0) 60%);
     grid-template-columns: 100%;
 }
 
@@ -14,7 +14,7 @@
     width: 55%;
     aspect-ratio: 1/1;
     border-radius: 1000px;
-    background: var(--sunbg);
+    background: linear-gradient(0deg, var(--sunbg) 0%, rgba(20, 20, 20, 1) 100%);
     grid-area: 1/1;
     justify-self: right;
     z-index: 1;
