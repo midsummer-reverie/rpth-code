@@ -6,6 +6,18 @@
   width: 100%;
 }
 
+.wwrp-text b,
+.wwrp-text strong {
+  font-weight: 700;
+  color: var(--wwrp-bold, inherit);
+}
+
+.wwrp-text i,
+.wwrp-text em {
+  font-style: italic;
+  color: var(--wwrp-italic, inherit);
+}
+
 .wwrp-card {
   --u: calc(1cqw * var(--wwrp-scale, 1.65));
   width: 75%;
