@@ -6,14 +6,12 @@
   width: 100%;
 }
 
-.wwrp-text b,
-.wwrp-text strong {
+.wwrp-text :is(strong, b, .mycode_b) {
   font-weight: 700;
   color: var(--wwrp-bold, inherit);
 }
 
-.wwrp-text i,
-.wwrp-text em {
+.wwrp-text :is(em, i, .mycode_i){
   font-style: italic;
   color: var(--wwrp-italic, inherit);
 }
