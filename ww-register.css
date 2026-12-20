@@ -3,7 +3,6 @@
 .wwre-wrap {
   container-type: inline-size;
   width: 100%;
-  max-width: 850px;
 }
 
 .wwre-card {
@@ -15,6 +14,7 @@
   font: 1cqw 'Google Sans';
   position: relative;
   isolation: isolate;
+  max-width: 850px;
 }
 
 /* เส้นขอบแดงด้านใน */
