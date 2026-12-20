@@ -29,13 +29,13 @@
 
 .wwre-side {
   grid-area: 1/1/3/2;
-  background: var(--wwre-dark);
+  background: var(--wwre-body);
 }
 
 .wwre-banner {
   grid-area: 1/2/2/3;
   aspect-ratio: 2/1;
-  background: linear-gradient(90deg, var(--wwre-dark) 0%, rgba(255,255,255,0) 100%), var(--wwre-banner-img) center/cover;
+  background: linear-gradient(90deg, var(--wwre-body) 0%, rgba(255,255,255,0) 100%), var(--wwre-banner-img) center/cover;
   display: grid;
   box-sizing: border-box;
   padding: 2.2cqw;
@@ -85,6 +85,7 @@
 .wwre-sec {
   line-height: 1.7;
   font-size: 1.05cqw;
+  color: var(--wwre-text);
 }
 .wwre-sec-lg { font-size: 1.25cqw; }
 
