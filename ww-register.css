@@ -1,17 +1,19 @@
+@import url("https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap");
+
 .wwre-wrap {
   container-type: inline-size;
   width: 100%;
-  max-width: 1000px;
   margin: 0 auto;
 }
 
 .wwre-card {
+  --u: calc(1cqw * var(--wwre-scale, 1.65));
   width: 80%;
-  margin: 3.3cqw auto;
+  margin: calc(2 * var(--u)) auto;
   display: grid;
   grid-template-rows: auto auto auto;
   grid-template-columns: 1fr 1.75fr;
-  font: 1.65cqw 'Google Sans';
+  font: var(--u) 'Google Sans';
   position: relative;
   isolation: isolate;
 }
