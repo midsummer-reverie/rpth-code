@@ -3,17 +3,17 @@
 .wwre-wrap {
   container-type: inline-size;
   width: 100%;
-  max-width: 900px;
+  max-width: 1000px;
   margin: 0 auto;
 }
 
 .wwre-card {
   width: 80%;
-  margin: 3cqw auto;
+  margin: 3.6cqw auto;
   display: grid;
   grid-template-rows: auto auto auto;
   grid-template-columns: 1fr 1.75fr;
-  font: 1.5cqw 'Google Sans';
+  font: 1.8cqw 'Google Sans';
   position: relative;
   isolation: isolate;
 }
@@ -22,8 +22,8 @@
 .wwre-card::before {
   content: "";
   position: absolute;
-  inset: 1.8cqw;
-  border: 0.15cqw solid var(--wwre-red);
+  inset: 2.15cqw;
+  border: 0.18cqw solid var(--wwre-red);
   z-index: 3;
   pointer-events: none;
 }
@@ -39,7 +39,7 @@
   background: linear-gradient(90deg, var(--wwre-body) 0%, rgba(255,255,255,0) 100%), var(--wwre-banner-img);
   display: grid;
   box-sizing: border-box;
-  padding: 3.3cqw;
+  padding: 4cqw;
 }
 
 .wwre-logo {
@@ -56,15 +56,15 @@
   grid-area: 2/2/3/3;
   background: var(--wwre-red);
   box-sizing: border-box;
-  padding: 1.5cqw 1.5cqw 1.5cqw 3.75cqw;
-  font-size: 2.8cqw;
+  padding: 1.8cqw 1.8cqw 1.8cqw 4.5cqw;
+  font-size: 3.35cqw;
   font-weight: 600;
   box-shadow: 0 4px 6px 0 rgba(0,0,0,0.4);
   z-index: 4;
 }
 
 .wwre-blood {
-  font-size: 2cqw;
+  font-size: 2.4cqw;
   font-weight: 600;
   color: var(--wwre-blood);
 }
@@ -79,15 +79,15 @@
 .wwre-content {
   grid-area: 3/1/4/3;
   box-sizing: border-box;
-  padding: 4.1cqw;
+  padding: 4.9cqw;
   z-index: 5;
 }
 
 .wwre-sec {
   line-height: 1.7;
-  font-size: 1.6cqw;
+  font-size: 1.9cqw;
 }
-.wwre-sec-lg { font-size: 1.9cqw; }
+.wwre-sec-lg { font-size: 2.3cqw; }
 
 /* สีตัวหนังสือเนื้อหา */
 .wwre-text {
@@ -96,17 +96,17 @@
 
 .wwre-hr {
   width: 100%;
-  height: 0.08cqw;
+  height: 0.1cqw;
   border: 0;
   background: var(--wwre-label);
-  margin: 2.3cqw auto;
+  margin: 2.75cqw auto;
 }
 
 /* หัวข้อ */
 .wwre-row::before {
   color: var(--wwre-label);
   font-weight: 500;
-  padding-right: 1.3cqw;
+  padding-right: 1.55cqw;
 }
 .wwre-birth::before   { content: "วัน เดือน ปีเกิด:"; }
 .wwre-gender::before  { content: "เพศ:"; }
@@ -125,7 +125,7 @@
 
 .wwre-wand {
   width: 70%;
-  margin: 2.3cqw auto 0.8cqw;
+  margin: 2.75cqw auto 0.95cqw;
   pointer-events: none;
 }
 .wwre-wand img { width: 100%; display: block; }
@@ -145,8 +145,8 @@
   width: 40%;
   aspect-ratio: 1/1.2;
   box-sizing: border-box;
-  border: 0.5cqw solid var(--wwre-white);
-  margin: -1.5cqw 0 0 -1.5cqw;
+  border: 0.6cqw solid var(--wwre-white);
+  margin: -1.8cqw 0 0 -1.8cqw;
   box-shadow: 0 0 6px 0 rgba(0,0,0,0.75);
   rotate: -1.25deg;
   background: var(--wwre-photo-img);
