@@ -1,0 +1,187 @@
+@import url(https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap);
+@import url(https://midsummer-reverie.github.io/font-face/Hertine.css);
+
+.wwrp-wrap {
+  container-type: inline-size;
+  width: 100%;
+}
+
+.wwrp-card {
+  --u: calc(1cqw * var(--wwrp-scale, 1.65));
+  width: 75%;
+  margin: calc(2 * var(--u)) auto;
+  font: var(--u) 'Google Sans';
+  display: grid;
+  grid-template-rows: auto auto auto auto calc(3.4 * var(--u));
+  grid-template-columns: 1fr 2.2fr;
+  position: relative;
+  isolation: isolate;
+}
+
+/* เส้นขอบน้ำเงินด้านใน */
+.wwrp-card::before {
+  content: "";
+  position: absolute;
+  inset: calc(1.85 * var(--u));
+  border: calc(0.1 * var(--u)) solid var(--wwrp-blue);
+  z-index: 3;
+  pointer-events: none;
+}
+
+.wwrp-side {
+  grid-area: 1/1/2/2;
+  background: var(--wwrp-bg);
+}
+
+.wwrp-banner {
+  grid-area: 1/2/2/3;
+  aspect-ratio: 1.4/1;
+  background: linear-gradient(90deg, var(--wwrp-bg) 0%, rgba(255,255,255,0) 100%), var(--wwrp-banner-img);
+  box-sizing: border-box;
+  padding: calc(2.5 * var(--u));
+  display: grid;
+  z-index: 1;
+}
+
+.wwrp-logo {
+  grid-area: 1/1;
+  justify-self: end;
+  width: 20%;
+  aspect-ratio: 1.33/1;
+  background: var(--wwrp-white);
+  -webkit-mask: url(https://www.bbimg.org/images/2026/12/19/oRcZaWl.png) center/cover;
+  mask: url(https://www.bbimg.org/images/2026/12/19/oRcZaWl.png) center/cover;
+}
+
+.wwrp-title {
+  grid-area: 2/1/3/3;
+  box-sizing: border-box;
+  padding: calc(1 * var(--u)) calc(1.65 * var(--u));
+  background: var(--wwrp-blue);
+  box-shadow: 0 4px 5px 0 rgba(0,0,0,0.35);
+  z-index: 4;
+}
+
+.wwrp-name {
+  font: 700 calc(3 * var(--u)) 'Hertine';
+  color: var(--wwrp-white);
+  text-align: right;
+  line-height: 1.2;
+}
+
+.wwrp-sub {
+  font-size: calc(1.25 * var(--u));
+  font-weight: 500;
+  color: var(--wwrp-cream);
+  text-align: right;
+}
+
+.wwrp-body-bg {
+  grid-area: 3/1/6/3;
+  background: var(--wwrp-bg);
+  z-index: 2;
+}
+
+.wwrp-text {
+  grid-area: 3/1/4/3;
+  box-sizing: border-box;
+  padding: calc(5 * var(--u)) calc(4 * var(--u)) calc(2.2 * var(--u));
+  font-size: calc(1.1 * var(--u));
+  color: var(--wwrp-white);
+  line-height: 1.5;
+  text-align: justify;
+  z-index: 5;
+}
+
+.wwrp-note {
+  grid-area: 4/1/5/3;
+  box-sizing: border-box;
+  padding: calc(1.2 * var(--u)) calc(2.2 * var(--u));
+  background: var(--wwrp-blue);
+  box-shadow: 0 4px 5px 0 rgba(0,0,0,0.35);
+  font-size: calc(1.05 * var(--u));
+  font-weight: 500;
+  color: var(--wwrp-white);
+  z-index: 5;
+}
+
+/* กลุ่มรูปซ้อน */
+.wwrp-photos {
+  width: 55%;
+  grid-area: 1/1/3/3;
+  display: grid;
+  z-index: 6;
+}
+
+.wwrp-p { grid-area: 1/1; }
+
+.wwrp-p1 {
+  width: 55%;
+  height: 60%;
+  margin: 0 calc(2 * var(--u)) calc(6 * var(--u)) 0;
+  background: var(--wwrp-img1);
+  rotate: 6deg;
+  justify-self: end;
+  align-self: end;
+  z-index: 6;
+}
+
+.wwrp-p2 {
+  width: 60%;
+  height: 75%;
+  margin: calc(0.5 * var(--u)) 0 0 calc(-1.5 * var(--u));
+  background: var(--wwrp-img2);
+  rotate: -5deg;
+  border: calc(0.5 * var(--u)) solid var(--wwrp-gray);
+  z-index: 7;
+}
+
+.wwrp-p3 {
+  width: 65%;
+  height: 40%;
+  margin: 0 0 calc(-0.5 * var(--u)) calc(-4 * var(--u));
+  background: var(--wwrp-img3);
+  rotate: 1deg;
+  border: calc(0.4 * var(--u)) solid var(--wwrp-white);
+  align-self: end;
+  z-index: 7;
+}
+
+.wwrp-p4 {
+  width: 65%;
+  height: 40%;
+  margin: 0 0 calc(-1.5 * var(--u)) 0;
+  background: var(--wwrp-img4);
+  rotate: -3deg;
+  border: calc(0.4 * var(--u)) solid var(--wwrp-white);
+  align-self: end;
+  justify-self: end;
+  z-index: 8;
+}
+
+.wwrp-p2, .wwrp-p3, .wwrp-p4 {
+  box-shadow: 0 0 30px 2px rgba(0,0,0,0.3);
+}
+
+.wwrp-wand {
+  width: 100%;
+  height: 30%;
+  margin-bottom: calc(-1 * var(--u));
+  background: var(--wwrp-wand-img);
+  rotate: 100deg;
+  justify-self: center;
+  align-self: center;
+  z-index: 8;
+}
+
+.wwrp-sticker {
+  width: 30%;
+  aspect-ratio: 1/1;
+  grid-area: 1/2/2/3;
+  margin: 0 calc(-5 * var(--u)) calc(-2 * var(--u)) 0;
+  background: var(--wwrp-sticker-img);
+  rotate: 3deg;
+  align-self: end;
+  justify-self: end;
+  z-index: 7;
+}
