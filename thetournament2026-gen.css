@@ -6,7 +6,7 @@
     width: 80%;
     margin: auto;
     display: grid;
-    background: radial-gradient(80% 50% at 50% 40%, color-mix(in srgb var(--radialbg) 50%, transparent 50%) 0%, rgba(0, 0, 0, 0) 60%);
+    background: radial-gradient(80% 50% at 50% 40%, color-mix(in srgb, var(--radialbg) 50%, transparent 50%) 0%, rgba(0, 0, 0, 0) 60%);
     grid-template-columns: 100%;
 }
 
